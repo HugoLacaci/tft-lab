@@ -1,8 +1,17 @@
 {
- "syncedAt": "2026-12-01T02:04:01.684Z",
+ "syncedAt": "2026-12-02T02:30:57.672Z",
  "locale": "en-us",
  "source": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/",
  "index": [
+  {
+   "slug": "teamfight-tactics-patch-19-1",
+   "title": "Teamfight Tactics patch 19.1",
+   "description": "It’s time to start the tour, the Prismatic Tour.",
+   "publishedAt": "2026-12-01T19:00:00.000Z",
+   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-1",
+   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg?accountingTag=TFT",
+   "patch": "19.1"
+  },
   {
    "slug": "teamfight-tactics-patch-18-7",
    "title": "Teamfight Tactics patch 18.7",
@@ -353,18 +362,20 @@
    "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-14-8-notes-2025",
    "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/537e8317f6cc10c6e5907e81de6dadf6d49370de-1920x1080.jpg?accountingTag=TFT",
    "patch": "14.8"
-  },
-  {
-   "slug": "tft-ko-coliseum-overview",
-   "title": "TFT | K.O. Coliseum Overview",
-   "description": "Get the hot scoop on this summer’s most epic anime battles!",
-   "publishedAt": "2025-07-14T15:00:00.000Z",
-   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/tft-ko-coliseum-overview",
-   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1505e2b6c09974ff7b19137bf595e233cfafc3df-1920x1080.jpg?accountingTag=TFT",
-   "patch": null
   }
  ],
  "notes": [
+  {
+   "slug": "teamfight-tactics-patch-19-1",
+   "title": "Teamfight Tactics patch 19.1",
+   "description": "It’s time to start the tour, the Prismatic Tour.",
+   "publishedAt": "2026-12-01T19:00:00.000Z",
+   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-1",
+   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg?accountingTag=TFT",
+   "patch": "19.1",
+   "html": "<blockquote><p>Welcome! </p><p>Let’s get this Prismatic Tour on the road! 19.1 is the launch of our next set, which features 94 Champions across over 20 genres of music with the return of the Unlockable mechanic. Beyond the new set, we’re releasing a set of Player Appreciation Missions to earn Treasure Tokens and Mythic Chibis, the return of Pings, an upgrade to our end-of-game screens, and the Tour Collection to track your progress through the set!</p><p>For these patch notes, we’re just covering return systems and system changes. If you’re looking for more general information about the set, be sure to check out the <a href=\"https://youtu.be/ehNDT_IYjSQ?si=pEOMb-CeWaGwbPm0\" target=\"_blank\" rel=\"noreferrer\">Prismatic Tour Dev Drop</a>!</p><p>In Prismatic Tour, remember to turn music and sound effects on, because every change to your comp changes the music as well!</p></blockquote><div><span><img src=\"https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/324f7ff1edf0e0864b56f4068281aafdbb9af5f8-300x300.png\" /> Rodger \"Riot Prism\" Caudill</span></div><div><span><img src=\"https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/f6bf389636317d0e33ef7ab51c72928eda133f83-300x300.png\" /> Katie \"Riot Ukime\" Guo</span></div>",
+   "headings": []
+  },
   {
    "slug": "teamfight-tactics-patch-18-7",
    "title": "Teamfight Tactics patch 18.7",
@@ -701,33 +712,6 @@
      "level": 2,
      "text": "ENCHANTED WILDS COSMETIC LOADOUTS",
      "id": "patch-enchanted-wilds-cosmetic-loadouts"
-    }
-   ]
-  },
-  {
-   "slug": "teamfight-tactics-patch-17-9",
-   "title": "Teamfight Tactics patch 17.9",
-   "description": "It’s our final dedicated patch for Space Gods before Enchanted Wilds arrives on live.",
-   "publishedAt": "2026-08-11T18:00:00.000Z",
-   "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-17-9",
-   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f962dcbdcbf62c611666d7089e4c3cce6efbe81d-1920x1080.jpg?accountingTag=TFT",
-   "patch": "17.9",
-   "html": "<div><h2 id=\"patch-top\"> </h2><blockquote><p>It’s our final dedicated patch for Space Gods before Enchanted Wilds arrives on live. Note that, for those of you dedicated to space travel, you’ll still be able to play Space Gods even when Enchanted Wilds is live for a limited period. So for this final dedicated patch we’ve got some fun and exciting twists to keep space, the place.</p></blockquote><div><span><img src=\"https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/324f7ff1edf0e0864b56f4068281aafdbb9af5f8-300x300.png\" /> Rodger \"Riot Prism\" Caudill</span></div><div><span><img src=\"https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/f6bf389636317d0e33ef7ab51c72928eda133f83-300x300.png\" /> Katie \"Riot Ukime\" Guo</span></div><h2 id=\"patch-patch-highlights-\">PATCH HIGHLIGHTS</h2><div><div><div><a href=\"https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/190d4a2a7301af81fe3089df367a04e45a46ddd4-1920x1081.jpg\" target=\"_blank\" rel=\"noreferrer\"><span><img src=\"https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/190d4a2a7301af81fe3089df367a04e45a46ddd4-1920x1081.jpg\" /></span></a></div></div></div><h2 id=\"patch-enchanted-wilds\">ENCHANTED WILDS</h2><div><div><div><blockquote><p>Our newest set, Enchanted Wilds, will go live at the end of patch 17.9, on August 26th. To learn more about the set, check out our latest Dev Drop, or shorter bite-sized content.</p></blockquote><ul><li><a href=\"https://www.youtube.com/watch?v=HNeO1nRMK1E&quot;\" target=\"_blank\" rel=\"noreferrer\">Dev Drop: Enchanted Wilds</a></li><li><a href=\"https://youtube.com/shorts/sgO9RJtF0nE?si=LBMClleG4EdbA6rU&quot;\" target=\"_blank\" rel=\"noreferrer\">TFT Enchanted Wilds in 60 Seconds</a></li><li><a href=\"https://youtube.com/shorts/h5fJbzZNKUc?si=py1KmQKIryZtLYzU&quot;\" target=\"_blank\" rel=\"noreferrer\">TFT Set 18's Mechanic: Wisps!</a></li><li><a href=\"https://youtube.com/shorts/sEXazNbWTqU?si=rS13FY8JpJqMCPTb&quot;\" target=\"_blank\" rel=\"noreferrer\">The Wildest 5-costs of Set 18</a></li></ul></div></div></div><h2 id=\"patch-large-changes\">LARGE CHANGES</h2><div><div><div><blockquote><p>Large, like the verdant forest of Wisps and new champions to find in the Enchanted Wilds.</p></blockquote><hr /><h4>TRAITS</h4><blockquote><p>Giving some love to the Shepherd so the summon can feel more impactful, casting more often, scaling more throughout the fight, and have a powerful Shepherd (7) damage impact.</p></blockquote><ul><li>Shepherd Mana buff: 0/50 <span>⇒</span> 0/40</li><li>Shepherd AP Per Cast: 15 <span>⇒</span> 10</li><li>Shepherd Summon Shield Duration: 4s <span>⇒</span> 3s</li><li>Shepherd Tail Sweep Damage: 200/230/275 AP <span>⇒</span> 200/300/400 AP</li><li>Shepherd 7 Shepherd Wave Damage: 220 AP <span>⇒</span> 300 AP</li></ul><hr /><h4>UNITS: TIER 1</h4><blockquote><p>It’s all in the heart of the cards. Twisted Fate will now have much higher high-rolls and much weaker (and tilting) low-rolls.</p></blockquote><ul><li>Twisted Fate now always grants gold if a 9 is rolled, regardless of star level. If a 1 is rolled, Twisted Fate takes 15% max health true damage.</li><li>Twisted Fate Minimum Damage: 200/305/460/800 AP <span>⇒</span> 30/45/70/120 AP</li><li>Twisted Fate Maximum Damage: 450/675/1015/1725 AP <span>⇒</span> 680/1020/1550/2650 AP</li></ul><hr /><h4>UNITS: TIER 2</h4><blockquote><p>Through partial reworks and big buffs we’re creating new high damage carries or just making sure Gwen can cut above the B-tier.<br /><br />By adopting her Champion Augment into her base ability, Meepsie is channeling her inner DIVE, truly going out with a bang, bang, bang, bang.</p></blockquote><ul><li>Gwen Groove Threshold: 40% <span>⇒</span> 50%</li><li>Gwen Primary Target Damage: 145/220/410 AP <span>⇒</span> 155/235/440 AP</li><li>Milio has a 40% chance to cast an additional time at an additional target that can also bounce to new targets.</li><li>Milio Primary Spell Damage: 255/380/575 AP <span>⇒</span> 200/300/470 AP</li><li>Milio Bounce Damage: 85/130/190 AP <span>⇒</span> 60/90/150 AP</li><li>Meepsie Role: Magic Tank <span>⇒</span> Magic Fighter</li><li>Meepsie Mana: 50/100 <span>⇒</span> 0/55</li><li>Meepsie Base AD: 65 <span>⇒</span> 20</li><li>Meepsie Base AS: 0.55 <span>⇒</span> 0.65</li><li>Meepsie Spell Replaced with Champion Augment’s “Big Bang”</li><li>Meepsie Passive Damage: 40/60/90 AP <span>⇒</span> 30/45/70 AP</li><li>Meepsie Spell Damage: 240/360/560 AP <span>⇒</span> 180/270/425 AP</li><li>Meepsie Bonus Passive Damage Per Meep: 60% <span>⇒</span> 50%</li><li>Meepsie Stun Duration: 1.25/1.5/1.75s <span>⇒</span> 1/1/1.5s</li></ul><hr /><h4>UNITS: TIER 3</h4><blockquote><p>More Gold, more Attack Speed, more Damage.<br /><br />Whether you’re printing gold with reroll Lulu, or giving your Rhaast a Sterak’s to become the AD Bruiser you know from Summoner’s Rift… anything is rhaasstible.</p></blockquote><ul><li>Lulu Medallion Gold Dropped: 1/3/5 <span>⇒</span> 1/4/7</li><li>Maokai Base Attack Speed: 0.6 <span>⇒</span> 0.7</li><li>Maokai NOVA Selector Max Health Damage: 8% <span>⇒</span> 12%</li><li>Rhaast Spell Duration: 2s <span>⇒</span> 1s</li><li>Rhaast Spell Damage: 120/180/300 AD <span>⇒</span> 400/600/1000 AD</li></ul><hr /><h4>UNITS: TIER 4</h4><blockquote><p>Annnnnd even more gold.</p></blockquote><ul><li>Tahm Kench Oracle gold per round increased</li></ul><hr /><h4>UNITS: TIER 5</h4><blockquote><p>If you still haven’t played Zed yet by somehow low rolling your Augments all set, this is your best chance to change that. Zed’s formally entered the set, but with his entrance we’re giving him a decent sized nerf due to his newfound availability.</p></blockquote><ul><li>Zed Invader Zed Augment removed</li><li>Zed Added to the base champion roster</li><li>Zed Base Health: 1300 <span>⇒</span> 1100</li></ul></div></div></div></div>",
-   "headings": [
-    {
-     "level": 2,
-     "text": "PATCH HIGHLIGHTS",
-     "id": "patch-patch-highlights-"
-    },
-    {
-     "level": 2,
-     "text": "ENCHANTED WILDS",
-     "id": "patch-enchanted-wilds"
-    },
-    {
-     "level": 2,
-     "text": "LARGE CHANGES",
-     "id": "patch-large-changes"
     }
    ]
   }
